@@ -6,18 +6,19 @@
 <link rel="icon" href="image/favicon.png">
 <title>Heather &amp; Jack – Save the Date</title>
 <meta property="og:type" content="website">
-<meta property="og:title" content="Save the Date – Jack & Heather">
+<meta property="og:title" content="Save the Date – Jack &amp; Heather">
 <meta property="og:description" content="Sunday, 5 September 2027 · Troon. Formal invitation to follow.">
 <meta property="og:url" content="https://jayroot7.github.io/wedding/">
-<meta property="og:image" content="https://jayroot7.github.io/wedding/image/edinburgh.JPG">
+<meta property="og:image" content="https://jayroot7.github.io/wedding/image/preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Monsieur+La+Doulaise&family=MonteCarlo&family=Mr+De+Haviland&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#000;--soft:#000;--line:#e8e8e8;--accent:#576d48;--btn:#e7dfca;--btn-hover:#c9bea6;color-scheme:light}
+:root{--ink:#000;--soft:#000;--line:#e7dfca;--accent:#e7dfca;--btn:#e7dfca;--btn-hover:#c9bea6;color-scheme:light}
 *{box-sizing:border-box}
 html{overflow-wrap:break-word;scroll-padding-top:env(safe-area-inset-top,0px)}
+html.locked,html.locked body{overflow:hidden;height:100%}
 body{margin:0;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px);background:#fff;color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;font-size:21px;font-weight:500;line-height:1.5;text-align:center;-webkit-font-smoothing:antialiased;font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1;overflow-x:clip}
 .script{font-family:"Monsieur La Doulaise","Snell Roundhand",cursive;font-weight:400}
 .caps{letter-spacing:.24em;text-indent:.24em;text-transform:uppercase;font-size:.88rem;color:var(--soft);font-weight:600}
@@ -31,9 +32,9 @@ body{margin:0;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,
 .std{padding:18px 0 56px}
 .std h1{display:flex;justify-content:center;align-items:baseline;gap:.35em;white-space:nowrap;margin:0;font-weight:400;line-height:1}
 .std h1 .w{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;text-transform:uppercase;letter-spacing:.2em;font-size:clamp(1.4rem,6.4vw,2rem);color:var(--ink)}
-.std h1 .the{font-family:"Mrs Saint Delafield",cursive;font-size: clamp(1.65rem, 6.38vw, 2.4rem); color:#576d48;line-height:.8}
+.std h1 .the{font-family:"Mrs Saint Delafield",cursive;font-size:clamp(1.65rem,6.38vw,2.4rem);color:#576d48;line-height:.8}
 .std .names{letter-spacing:.2em;text-indent:.2em;text-transform:uppercase;font-size:clamp(1rem,3.4vw,1.25rem);font-weight:600;margin:16px 0 0;color:var(--ink)}
-.std .city{letter-spacing:.2em;text-indent:.2em;text-transform:uppercase;font-size:1.15rem;font-weight:700;color:var(--accent);margin:40px 0 6px;padding-top:36px;border-top:1px solid var(--line)}
+.std .city{letter-spacing:.2em;text-indent:.2em;text-transform:uppercase;font-size:1.15rem;font-weight:700;color:#576d48;margin:40px 0 6px;padding-top:36px;border-top:1px solid var(--line)}
 .std .date{font-size:clamp(1.4rem,6.4vw,2rem);letter-spacing:.16em;text-indent:.16em;font-weight:600;line-height:1.4;margin:0}
 .std .follow{margin:22px 0 0;font-size:.8rem}
 
@@ -46,7 +47,7 @@ body{margin:0;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,
 /* SECTIONS */
 section.block{border-top:1px solid var(--line);padding:56px 0}
 .sub{font-size:1.2rem;color:var(--soft);margin:12px 0 0}
-#subtext{font-family:"MonteCarlo";font-size:clamp(1.4rem,4.5vw,1.8rem);line-height:1.5;color:#000}
+#subtext{letter-spacing:.2em;text-indent:.2em;text-transform:uppercase;font-size:clamp(.95rem,3.4vw,1.15rem);font-weight:700;line-height:1.8;color:#000}
 
 /* BUTTONS */
 .btn{display:inline-block;max-width:100%;line-height:1.6;margin-top:28px;padding:16px 30px;background:var(--btn);color:#000;text-decoration:none;letter-spacing:.2em;text-indent:.2em;text-transform:uppercase;font-size:.88rem;font-weight:700;border:0;border-radius:2px;font-family:inherit;cursor:pointer;transition:background .25s}
@@ -56,8 +57,6 @@ section.block{border-top:1px solid var(--line);padding:56px 0}
 .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
 .btns .btn{width:min(320px,100%);margin-top:0;border:1px solid #cfcfcf;padding-left:12px;padding-right:12px}
 .btns .btn.ghost:hover{background:var(--btn)}
-
-/* VENUE */
 
 /* ADDRESS DROPDOWN */
 #toggle{width:min(320px,100%);padding-left:12px;padding-right:12px;border:1px solid #cfcfcf}
@@ -81,6 +80,25 @@ section.block{border-top:1px solid var(--line);padding:56px 0}
 .rsvp .msg.err{color:#8f3a2b}
 .thanks{display:none;margin-top:30px}.thanks .script{font-size:3.4rem;color:var(--ink);margin:0}
 
+/* ENVELOPE (white card, gold writing) */
+.env{--gold:#b08d4f;position:fixed;inset:0;z-index:100;perspective:1600px;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#fff 0%,#fcfcfb 70%,#f2f2f0 100%);transition:opacity .5s ease .25s,transform .7s cubic-bezier(.6,0,.3,1) .15s}
+.env.gone{opacity:0;transform:translateY(8%);pointer-events:none}
+.env .folds{position:absolute;inset:0;width:100%;height:100%}
+.flap{position:absolute;top:0;left:0;right:0;height:64%;transform-origin:50% 0;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.55,0,.25,1);z-index:3}
+.env.open .flap{transform:rotateX(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.face svg{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 10px 14px rgba(60,55,40,.16))}
+.face.back{transform:rotateX(180deg)}
+.env .to{position:absolute;top:26%;left:0;right:0;padding:0 18px}
+.env .to .caps{font-size:clamp(.9rem,2.3vw,1.25rem);color:#000;letter-spacing:.2em;margin-bottom:.7em;opacity:0;animation:fi .8s ease .2s forwards}
+@keyframes fi{to{opacity:1}}
+.env .to .script{font-size:clamp(3.6rem,14vw,6.5rem);line-height:1.2;min-height:1.2em;color:#000;margin-top:.1em}
+.seal{position:absolute;left:50%;top:93%;width:clamp(74px,11vw,112px);aspect-ratio:.78;transform:translate(-50%,-50%);border:0;padding:0;cursor:pointer;border-radius:50%;background:radial-gradient(circle at 35% 28%,#fff,#f7f7f4 62%,#e8e8e4);box-shadow:inset 0 2px 3px #fff,inset 0 -6px 10px rgba(0,0,0,.07),0 8px 14px rgba(0,0,0,.18);animation:pulse 3s ease-in-out infinite}
+.seal::before{content:"";position:absolute;inset:7%;border-radius:50%;border:1.5px solid rgba(0,0,0,.07);box-shadow:inset 0 1px 1px #fff}
+.seal svg{position:absolute;inset:12% 18%;width:64%;height:76%;overflow:visible}
+@keyframes pulse{50%{transform:translate(-50%,-50%) scale(1.04)}}
+.openbtn{position:absolute;bottom:8%;left:0;right:0;background:none;border:0;font:inherit;font-weight:600;cursor:pointer;color:#000;letter-spacing:.16em;text-transform:uppercase;font-size:clamp(.8rem,1.6vw,.95rem)}
+.openbtn span{border-bottom:1px solid rgba(0,0,0,.45);padding-bottom:3px}
 
 @media(max-width:600px){
   .wrap{padding:0 20px}
@@ -88,15 +106,51 @@ section.block{border-top:1px solid var(--line);padding:56px 0}
   .count{gap:4px}.count div{min-width:62px;padding:6px 4px}.count b{font-size:2rem}.count small{letter-spacing:.12em;text-indent:.12em;font-size:.7rem}
   .btn{letter-spacing:.14em;text-indent:.14em;padding:15px 20px}
   section.block{padding:48px 0}
+  .flap{height:74%}
+  .env .to{top:25%}
+  .env .to .caps{font-size:1rem}
+  .env .to .script{font-size:clamp(3.8rem,17vw,5.2rem)}
+  .seal{width:clamp(96px,28vw,130px)}
+  .openbtn{bottom:6%;font-size:.88rem}
 }
 @media(max-width:480px){.rsvp .row{grid-template-columns:1fr;gap:0}}
-@media(prefers-reduced-motion:reduce){.panel,.panel-in,#toggle::after{transition:none}}
+@media(prefers-reduced-motion:reduce){.panel,.panel-in,#toggle::after,.seal{transition:none;animation:none}.flap,.env{transition-duration:.01s;transition-delay:0s}}
 </style>
+<script>document.documentElement.className="js locked"</script>
 </head>
 <body>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs><symbol id="flapP" viewBox="0 0 1000 560"><path d="M0 0H1000V250C1000 330 930 362 870 332C810 302 772 332 742 392C702 470 604 522 500 522C396 522 298 470 258 392C228 332 190 302 130 332C70 362 0 330 0 250Z"/></symbol></defs>
+</svg>
+
+<!-- ENVELOPE -->
+<div class="env" id="env">
+  <svg class="folds" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 100 L50 48 L100 100" fill="none" stroke="rgba(176,141,79,.25)" stroke-width=".25" vector-effect="non-scaling-stroke"/>
+    <path d="M0 40 L50 72 L100 40" fill="none" stroke="rgba(176,141,79,.15)" stroke-width=".25" vector-effect="non-scaling-stroke"/>
+  </svg>
+  <div class="flap">
+    <div class="face">
+      <svg viewBox="0 0 1000 560" preserveAspectRatio="none" aria-hidden="true">
+        <defs><linearGradient id="fg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#f8f8f6"/></linearGradient></defs>
+        <use href="#flapP" fill="url(#fg)"/>
+        <use href="#flapP" fill="none" stroke="rgba(176,141,79,.4)" stroke-width="1.2" transform="translate(500 0) scale(.955 .93) translate(-500 8)" vector-effect="non-scaling-stroke"/>
+      </svg>
+      <div class="to"><div class="caps">A Love Letter From</div><div class="script" id="typed" aria-label="Jack and Heather">Jack &amp; Heather</div></div>
+      <button class="seal" id="seal" aria-label="Open the invitation">
+        <svg viewBox="0 0 60 80"><g text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="19" font-weight="700" letter-spacing="1.5"><text x="30.7" y="48.7" fill="rgba(0,0,0,.2)">H&amp;J</text><text x="29.5" y="47.5" fill="#fff">H&amp;J</text><text x="30" y="48" fill="#e6e6e1">H&amp;J</text></g></svg>
+      </button>
+    </div>
+    <div class="face back">
+      <svg viewBox="0 0 1000 560" preserveAspectRatio="none" aria-hidden="true"><use href="#flapP" fill="#f2f2ef"/></svg>
+    </div>
+  </div>
+  <button class="openbtn" id="openbtn"><span>Open the invitation</span></button>
+</div>
+
 <main>
- <img class="photo" src="image/edinburgh.JPG" alt="Heather and Jack">
+  <img class="photo" src="image/edinburgh.JPG" alt="Heather and Jack">
 
   <div class="wrap">
     <section class="std">
@@ -148,8 +202,37 @@ section.block{border-top:1px solid var(--line);padding:56px 0}
   </div>
 </main>
 
-
 <script>
+// envelope
+var env = document.getElementById("env"), opened = false;
+function openEnv(){
+  if(opened) return; opened = true;
+  env.classList.add("open");
+  setTimeout(function(){ env.classList.add("gone"); document.documentElement.classList.remove("locked"); }, 450);
+  setTimeout(function(){ env.remove(); }, 1500);
+}
+document.getElementById("seal").addEventListener("click", function(e){ e.stopPropagation(); openEnv(); });
+document.getElementById("openbtn").addEventListener("click", openEnv);
+env.addEventListener("click", openEnv);
+
+var typedEl = document.getElementById("typed"), full = "Jack & Heather", started = false;
+function typeNames(){
+  if(started) return; started = true;
+  var a = document.createElement("span"), b = document.createElement("span"), i = 0;
+  b.style.visibility = "hidden"; b.textContent = full; typedEl.textContent = ""; typedEl.append(a, b);
+  var t = setInterval(function(){
+    i++; a.textContent = full.slice(0, i); b.textContent = full.slice(i);
+    if(i >= full.length){ clearInterval(t); setTimeout(openEnv, 500); }
+  }, 90);
+}
+if(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches){ setTimeout(openEnv, 800); }
+else {
+  typedEl.textContent = "\u00a0";
+  var go = function(){ setTimeout(typeNames, 300); };
+  if(document.fonts && document.fonts.ready){ document.fonts.ready.then(go); } else { go(); }
+  setTimeout(typeNames, 1500);
+}
+
 // countdown
 var target = new Date(2027, 8, 5, 0, 0, 0);
 var pad = function(n){ return String(n).padStart(2, "0"); };
