@@ -7,7 +7,7 @@
 <title>Heather &amp; Jack – Save the Date</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Monsieur+La+Doulaise&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#22221f;--soft:#5c584f;--line:#e8e6df;--accent:#515a3a;--btn:#e9e5d6;--btn-hover:#ddd7c2;color-scheme:light}
+:root{--ink:#22221f;--soft:#5c584f;--line:#e8e6df;--accent:#22221f;--btn:#e9e5d6;--btn-hover:#ddd7c2;color-scheme:light}
 *{box-sizing:border-box}
 html{overflow-wrap:break-word;scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px);background:#fff;color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;font-size:21px;font-weight:500;line-height:1.5;text-align:center;-webkit-font-smoothing:antialiased;font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1;overflow-x:clip}
@@ -15,16 +15,16 @@ body{margin:0;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,
 .caps{letter-spacing:.24em;text-indent:.24em;text-transform:uppercase;font-size:.88rem;color:var(--soft);font-weight:600}
 
 /* PHOTO */
-.photo{display:block;width:calc(100% - 40px);max-width:760px;height:auto;margin:20px auto 0}
+.photo{display:block;width:calc(100% - 40px);max-width:900px;height:auto;margin:20px auto 0;filter:grayscale(1)}
 @media(max-width:600px){.photo{width:calc(100% - 24px);margin-top:12px}}
 
 /* SAVE THE DATE */
 .wrap{max-width:640px;margin:0 auto;padding:0 24px}
-.std{padding:48px 0 56px}
+.std{padding:18px 0 56px}
 .std h1{display:flex;justify-content:center;align-items:baseline;gap:.35em;white-space:nowrap;margin:0;font-weight:400;line-height:1}
-.std h1 .w{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;text-transform:uppercase;letter-spacing:.16em;font-size:clamp(1.3rem,6vw,2.2rem);color:var(--ink)}
-.std h1 .the{font-family:"Monsieur La Doulaise",cursive;font-size:clamp(3rem,14vw,5.4rem);color:var(--accent);line-height:.8}
-.std .married{font-size:clamp(2.8rem,9vw,3.6rem);margin:18px 0 0;color:var(--ink);line-height:1.3}
+.std h1 .w{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;text-transform:uppercase;letter-spacing:.2em;font-size:clamp(1.15rem,4.6vw,1.7rem);color:var(--ink)}
+.std h1 .the{font-family:"Monsieur La Doulaise",cursive;font-size:clamp(2.6rem,10vw,3.8rem);color:var(--ink);line-height:.8}
+.std .names{letter-spacing:.2em;text-indent:.2em;text-transform:uppercase;font-size:clamp(1rem,3.4vw,1.25rem);font-weight:600;margin:16px 0 0;color:var(--ink)}
 .std .city{letter-spacing:.2em;text-indent:.2em;text-transform:uppercase;font-size:1.15rem;font-weight:700;color:var(--accent);margin:28px 0 6px}
 .std .date{font-size:clamp(1.4rem,6.4vw,2rem);letter-spacing:.16em;text-indent:.16em;font-weight:600;line-height:1.4;margin:0}
 .std .follow{margin:22px 0 0;font-size:.8rem}
@@ -37,7 +37,6 @@ body{margin:0;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,
 
 /* SECTIONS */
 section.block{border-top:1px solid var(--line);padding:56px 0}
-.block .script.lead{font-size:clamp(2.8rem,9vw,4rem);color:var(--accent);margin:0;line-height:1.25}
 .sub{font-size:1.2rem;color:var(--soft);margin:12px 0 0}
 
 /* BUTTONS */
@@ -92,7 +91,7 @@ section.block{border-top:1px solid var(--line);padding:56px 0}
   <div class="wrap">
     <section class="std">
       <h1 aria-label="Save the Date"><span class="w">Save</span><span class="the">the</span><span class="w">Date</span></h1>
-      <p class="script married">We’re getting Married</p>
+      <p class="names">Jack &amp; Heather</p>
       <p class="city">Troon</p>
       <p class="date caps">Sunday, 5 September 2027</p>
       <p class="caps follow">Formal invitation to follow</p>
@@ -102,7 +101,6 @@ section.block{border-top:1px solid var(--line);padding:56px 0}
     </section>
 
     <section class="block closing">
-      <p class="script lead">We look forward to celebrating together</p>
       <p class="sub" id="subtext">Kindly share your address so we can send your formal invitation.</p>
       <button class="btn" type="button" id="toggle" aria-expanded="false" aria-controls="panel">Share your address</button>
       <div class="panel" id="panel">
