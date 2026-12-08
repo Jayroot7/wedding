@@ -4,10 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="image/favicon.png">
-<title>Jack &amp; Heather – Save the Date</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Monsieur+La+Doulaise&family=Mr+De+Haviland&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<title>Heather &amp; Jack – Save the Date</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Save the Date – Jack & Heather">
+<meta property="og:description" content="Sunday, 5 September 2027 · Troon. Formal invitation to follow.">
+<meta property="og:url" content="https://jayroot7.github.io/wedding/">
+<meta property="og:image" content="https://jayroot7.github.io/wedding/image/edinburgh.JPG">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Monsieur+La+Doulaise&family=MonteCarlo&family=Mr+De+Haviland&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#000;--soft:#000;--line:#e8e8e8;--accent:#7a7a7a;--btn:#ececec;--btn-hover:#dedede;color-scheme:light}
+:root{--ink:#000;--soft:#000;--line:#e8e8e8;--accent:#576d48;--btn:#e7dfca;--btn-hover:#c9bea6;color-scheme:light}
 *{box-sizing:border-box}
 html{overflow-wrap:break-word;scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px);background:#fff;color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;font-size:21px;font-weight:500;line-height:1.5;text-align:center;-webkit-font-smoothing:antialiased;font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1;overflow-x:clip}
@@ -15,15 +23,15 @@ body{margin:0;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,
 .caps{letter-spacing:.24em;text-indent:.24em;text-transform:uppercase;font-size:.88rem;color:var(--soft);font-weight:600}
 
 /* PHOTO */
-.photo{display:block;width:calc(100% - 40px);max-width:900px;height:auto;margin:20px auto 0}
-@media(max-width:600px){.photo{width:calc(100% - 24px);margin-top:12px}}
+.photo{display:block;width:calc(100% - 40px);max-width:900px;height:auto;margin:20px auto 40px}
+@media(max-width:600px){.photo{width:calc(100% - 24px);margin-top:12px;margin-bottom:24px}}
 
 /* SAVE THE DATE */
 .wrap{max-width:640px;margin:0 auto;padding:0 24px}
 .std{padding:18px 0 56px}
 .std h1{display:flex;justify-content:center;align-items:baseline;gap:.35em;white-space:nowrap;margin:0;font-weight:400;line-height:1}
-.std h1 .w{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;text-transform:uppercase;letter-spacing:.2em;font-size:clamp(1.15rem,4.6vw,1.7rem);color:var(--ink)}
-.std h1 .the{font-family:"Mrs Saint Delafield",cursive;font-size: clamp(1.47rem, 5.67vw, 2.13rem);color:var(--ink);line-height:.8}
+.std h1 .w{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;text-transform:uppercase;letter-spacing:.2em;font-size:clamp(1.4rem,6.4vw,2rem);color:var(--ink)}
+.std h1 .the{font-family:"Mrs Saint Delafield",cursive;font-size: clamp(1.65rem, 6.38vw, 2.4rem); color:#576d48;line-height:.8}
 .std .names{letter-spacing:.2em;text-indent:.2em;text-transform:uppercase;font-size:clamp(1rem,3.4vw,1.25rem);font-weight:600;margin:16px 0 0;color:var(--ink)}
 .std .city{letter-spacing:.2em;text-indent:.2em;text-transform:uppercase;font-size:1.15rem;font-weight:700;color:var(--accent);margin:40px 0 6px;padding-top:36px;border-top:1px solid var(--line)}
 .std .date{font-size:clamp(1.4rem,6.4vw,2rem);letter-spacing:.16em;text-indent:.16em;font-weight:600;line-height:1.4;margin:0}
@@ -38,7 +46,7 @@ body{margin:0;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,
 /* SECTIONS */
 section.block{border-top:1px solid var(--line);padding:56px 0}
 .sub{font-size:1.2rem;color:var(--soft);margin:12px 0 0}
-#subtext{font-family:"Mr De Haviland",cursive;font-size:clamp(1.9rem,6vw,2.4rem);line-height:1.3;color:#000}
+#subtext{font-family:"MonteCarlo";font-size:clamp(1.4rem,4.5vw,1.8rem);line-height:1.5;color:#000}
 
 /* BUTTONS */
 .btn{display:inline-block;max-width:100%;line-height:1.6;margin-top:28px;padding:16px 30px;background:var(--btn);color:#000;text-decoration:none;letter-spacing:.2em;text-indent:.2em;text-transform:uppercase;font-size:.88rem;font-weight:700;border:0;border-radius:2px;font-family:inherit;cursor:pointer;transition:background .25s}
@@ -52,6 +60,7 @@ section.block{border-top:1px solid var(--line);padding:56px 0}
 /* VENUE */
 
 /* ADDRESS DROPDOWN */
+#toggle{width:min(320px,100%);padding-left:12px;padding-right:12px;border:1px solid #cfcfcf}
 #toggle::after{content:"";display:inline-block;width:7px;height:7px;margin-left:12px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-3px) rotate(45deg);transition:transform .3s}
 #toggle[aria-expanded="true"]::after{transform:translateY(1px) rotate(-135deg)}
 .panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s ease}
@@ -87,7 +96,7 @@ section.block{border-top:1px solid var(--line);padding:56px 0}
 <body>
 
 <main>
-  <img class="photo" src="image/Edi_24.10.26_FULL(6).JPG" alt="Heather and Jack">
+  <img class="photo" src="edinburgh.jpg" alt="Heather and Jack">
 
   <div class="wrap">
     <section class="std">
@@ -133,7 +142,7 @@ section.block{border-top:1px solid var(--line);padding:56px 0}
     <section class="block venue" style="padding-bottom:72px">
       <div class="btns" style="margin-top:0">
         <a class="btn" id="gcal" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Heather%20%26%20Jack%E2%80%99s%20Wedding&amp;dates=20270905/20270906&amp;details=We%E2%80%99re%20getting%20married%21%20Formal%20invitation%20to%20follow.&amp;location=Lochgreen%20House%2C%20Monktonhill%20Rd%2C%20Southwood%2C%20Troon%20KA10%207EN">Add to Google Calendar</a>
-        <a class="btn ghost" id="ics" href="#">Apple / Outlook calendar</a>
+        <a class="btn" id="ics" href="#">Apple / Outlook calendar</a>
       </div>
     </section>
   </div>
